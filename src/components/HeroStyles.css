@@ -1,0 +1,86 @@
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  
+}
+.hero-mid {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  
+}
+.hero-mid h1{
+    padding-top: 4rem;
+}
+ .hero img, .hero-mid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  color: #fff;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 90%;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  background: #fff;
+    background: transparent;
+  color: #fff;
+ 
+}
+
+.hero-text p {
+  font-size: 1.3rem;
+   padding: 0.5rem 0 2rem 0 ;
+  color: #fff;
+}
+
+.hero-text .show {
+    display: inline-block;
+  background: #fff;
+  padding: 1rem 2rem;
+letter-spacing: 2px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight:bold ;
+  border-radius: 6px;
+  color: #222;
+}
+.hero-text .hide {
+    display: none;
+}
+@media screen and (max-width: 555px){
+  /* Hero Text container ko responsive banane ke liye */
+  .hero-text {
+    width: 95%;          /* Taki text borders se touch na ho */
+    top: 60%;            /* Mobile par height adjust karne ke liye */
+  }
+
+  /* Main heading ka size chota karne ke liye taake text break ya cut na ho */
+  .hero-text h1 {
+    font-size: 1.8rem;   /* 3rem se chota karke 1.8rem kiya taake screen par fit aaye */
+    padding: 5px 10px;
+    line-height: 1.3;    /* Lines ke beech ka gap sahi karne ke liye */
+  }
+   
+  .hero-text p {
+    font-size: 1rem;     /* Paragraph text ko thoda chota kiya */
+    padding: 0 0 1.5rem 0;
+  }
+
+  .hero-text .show {
+    padding: 0.6rem 1.1rem;
+    border-radius: 6px;
+    font-size: 1rem;
+  }
+}
